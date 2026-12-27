@@ -1012,5 +1012,31 @@
     "price": 3299270
    }
   }
+ },
+ {
+  "date": "2026-12-27",
+  "rent_basis": "total",
+  "groups": {
+   "aluguel|Vila Nova Conceição": {
+    "n": 583,
+    "ppm2": 163.83,
+    "price": 24000
+   },
+   "aluguel|Itaim Bibi": {
+    "n": 536,
+    "ppm2": 123.59,
+    "price": 16000
+   },
+   "venda|Vila Nova Conceição": {
+    "n": 1180,
+    "ppm2": 27330.69,
+    "price": 5387700
+   },
+   "venda|Itaim Bibi": {
+    "n": 1424,
+    "ppm2": 19000.0,
+    "price": 3289090
+   }
+  }
  }
 ]
